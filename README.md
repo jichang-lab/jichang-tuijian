@@ -13,8 +13,10 @@
 
 - 📊 [**查看 2026 最新 62 家机场完整晚高峰实测红黑榜与严选 Top 3 测评官网 →**](https://jichang.ac/jichang-tuijian/)
 - 🔴 [**2026 跑路预警与 59 家淘汰机场避坑数据库（买前必查）→**](https://jichang.ac/reviews/hongheibang/)
+- 💰 [**2026 便宜好用 & 永久不限时流量包机场实测（¥158/1TB 永久包 · ¥79/年神车 · 魔戒/一元平替）→**](https://jichang.ac/reviews/buxianshi-liuliangbao-jichang/)
+- 🛡️ [**2026 IEPL 内网专线机场横评：奶昔 / 花云 / WgetCloud / JMS 高性价比平替拆解 →**](https://jichang.ac/reviews/iepl-zhuanxian-duibi/)
 - 🤖 [**ChatGPT / Claude 防封号原生 IP 节点与 Netflix 4K 专线实测 →**](https://jichang.ac/reviews/chatgpt-liulimeiti-jiedian/)
-- 💻 [**Clash Verge Rev / 小火箭 Shadowrocket / Sing-box 图文配置教程中心 →**](https://jichang.ac/tutorials/)
+- 💻 [**Clash Verge Rev / 小火箭 Shadowrocket / v2rayN / 软路由教程中心 →**](https://jichang.ac/tutorials/)
 
 | 核心指标 | 实验室当前统计（截至 2026.12） | 说明 |
 | :--- | :--- | :--- |
@@ -110,7 +112,9 @@
    - 📘 完整扫码导入订阅与分流教程：[**2026 苹果 iOS 小火箭 Shadowrocket 保姆级教程 →**](https://jichang.ac/tutorials/shadowrocket-ios/)
 3. **Android 安卓手机 / 电视端**（首选 **Clash Meta for Android (CMFA)** 或 **Sing-box**）：
    - 📘 国产手机防杀后台断流与订阅导入指南：[**Android 安卓 Clash Meta 与 Sing-box 配置教程 →**](https://jichang.ac/tutorials/android-clash-singbox/)
-4. **进阶协议科普与晚高峰防超时优化**：
+4. **Windows v2rayN / OpenWrt 家庭软路由 / Apple TV 4K 影院**：
+   - 📘 v2rayN v7 多核订阅分组、OpenClash/Nikki 全屋分流与 Apple TV 4K 杜比视界直装小火箭教程：[**v2rayN 与 OpenWrt 软路由 / Apple TV 科学上网指南 →**](https://jichang.ac/tutorials/v2rayn-singbox-ruanluyou/)
+5. **进阶协议科普与晚高峰防超时优化**：
    - 📘 AnyTLS / Hysteria 2 / VLESS-Reality 哪个抗封锁最强？一到晚上 8 点就超时怎么破？[**科学上网晚高峰防超时与加密 DoH 优化手册 →**](https://jichang.ac/tutorials/wan-gaofeng-youhua/)
 
 ---
@@ -127,5 +131,6 @@
 
 - 🔬 [关于我们与 7 维千兆三网实测评分方法论](https://jichang.ac/about/)
 - ⚖️ [免责声明、隐私保护与独立评测透明度说明](https://jichang.ac/disclaimer/)
+- 📡 [RSS 2.0 评测与规则更新订阅源 (`rss.xml`)](https://jichang.ac/rss.xml)
 
 *如果本仓库的分流配置模板与实测避坑指南帮您省下了踩坑冤枉钱，欢迎点击右上角 **⭐ Star** 收藏防走丢！最新测速数据每月同步更新于 [**https://jichang.ac/**](https://jichang.ac/)。*

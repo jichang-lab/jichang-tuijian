@@ -77,7 +77,10 @@ dns:
 
 # ------------------------------------------------------------------------------
 # 双机场防失联订阅池 (推荐架构: 主力 IEPL 专线 + 高性价比备用订阅)
-# 严选榜单参考: https://jichang.ac/jichang-tuijian/
+#   - 主力 IEPL 专线推荐 (Fly Airport): https://jichang.ac/go/fly
+#   - AI 原生防封专线推荐 (寰宇云): https://jichang.ac/go/hyy
+#   - 备用大流量/不限时推荐 (筋斗云): https://jichang.ac/go/jdy
+#   - 完整实测榜单: https://jichang.ac/jichang-tuijian/
 # ------------------------------------------------------------------------------
 proxy-providers:
   PrimaryIEPL:

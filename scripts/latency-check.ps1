@@ -176,6 +176,6 @@ $report | Format-Table -AutoSize
 
 Write-Host "------------------------------------------------------------------------" -ForegroundColor DarkGray
 Write-Host "诊断建议:" -ForegroundColor Yellow
-Write-Host "  1. 若晚高峰丢包比例 > 0% 或 Google 204 平均延迟 > 500ms，说明公网中转超售限速，建议切换 IEPL 专线节点。"
-Write-Host "  2. 若 ChatGPT / Claude 返回 HTTP 403，说明当前节点为万人共享机房脏 IP，极易封号，请改用原生 ISP 洁净落地节点。"
+Write-Host "  1. 若晚高峰丢包比例 > 0% 或 Google 204 平均延迟 > 500ms，说明公网中转超售限速，建议切换 IEPL 专线 (https://jichang.ac/go/fly) 或大带宽中转 (https://jichang.ac/go/jdy)。"
+Write-Host "  2. 若 ChatGPT / Claude 返回 HTTP 403，说明当前节点为万人共享机房脏 IP，极易封号，请改用原生 ISP 洁净落地节点 (https://jichang.ac/go/hyy)。"
 Write-Host "  3. 2026 最新 62 家机场晚高峰实测红黑榜与严选 Top 3 指南: https://jichang.ac/jichang-tuijian/" -ForegroundColor Cyan

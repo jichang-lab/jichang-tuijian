@@ -5,7 +5,10 @@
 # 更新日期: 2026-12
 # 使用说明:
 #   1. 将下方 proxy-providers.MainSubscription.url 替换为您在主力机场后台复制的订阅链接
-#      (推荐严选主力榜单: https://jichang.ac/jichang-tuijian/)
+#      - 严选总榜: https://jichang.ac/jichang-tuijian/
+#      - Top 1 IEPL 全能专线 (Fly Airport): https://jichang.ac/go/fly
+#      - Top 2 大带宽多设备/不限时 (筋斗云): https://jichang.ac/go/jdy
+#      - Top 3 Claude/ChatGPT 原生防封 (寰宇云): https://jichang.ac/go/hyy
 #   2. 导入 Clash Verge Rev -> 订阅 (Profiles) -> 右键启用并开启系统代理或 TUN 模式
 # ==============================================================================
 

@@ -3,7 +3,7 @@
     本地代理节点晚高峰延迟、丢包率、出口 IP 归属与 AI/流媒体连通性一键体检脚本 (Windows PowerShell)
 
 .DESCRIPTION
-    由「千兆三网科学上网测速实验室」(https://jichang-ceping.pages.dev/) 开源维护。
+    由「千兆三网科学上网测速实验室」(https://jichang.ac/) 开源维护。
     支持自动探测本机 Clash Verge Rev / Mihomo Party / V2RayN / Sing-box 本地混合代理端口 (7897 / 7890 / 10808)，
     对 Google 204、Cloudflare Trace、GitHub API、ChatGPT、Claude、Netflix 与 YouTube 进行多轮真实 HTTP+TLS 握手延迟采样，
     辅助判断当前节点在晚高峰 (20:00-23:00) 是否存在隐性限流、高抖动或机房脏 IP 风控。
@@ -64,7 +64,7 @@ function Find-LocalProxy {
 
 Write-Host "========================================================================" -ForegroundColor Cyan
 Write-Host "  千兆三网测速实验室 · 本地代理节点晚高峰连通性与 RTT 体检工具 v2026.12" -ForegroundColor Cyan
-Write-Host "  实测榜单与排障手册: https://jichang-ceping.pages.dev/" -ForegroundColor DarkCyan
+Write-Host "  实测榜单与排障手册: https://jichang.ac/" -ForegroundColor DarkCyan
 Write-Host "========================================================================" -ForegroundColor Cyan
 
 if ([string]::IsNullOrWhiteSpace($ProxyUrl)) {
@@ -178,4 +178,4 @@ Write-Host "--------------------------------------------------------------------
 Write-Host "诊断建议:" -ForegroundColor Yellow
 Write-Host "  1. 若晚高峰丢包比例 > 0% 或 Google 204 平均延迟 > 500ms，说明公网中转超售限速，建议切换 IEPL 专线节点。"
 Write-Host "  2. 若 ChatGPT / Claude 返回 HTTP 403，说明当前节点为万人共享机房脏 IP，极易封号，请改用原生 ISP 洁净落地节点。"
-Write-Host "  3. 2026 最新 62 家机场晚高峰实测红黑榜与严选 Top 3 指南: https://jichang-ceping.pages.dev/jichang-tuijian/" -ForegroundColor Cyan
+Write-Host "  3. 2026 最新 62 家机场晚高峰实测红黑榜与严选 Top 3 指南: https://jichang.ac/jichang-tuijian/" -ForegroundColor Cyan

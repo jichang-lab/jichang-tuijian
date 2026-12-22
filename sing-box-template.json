@@ -1,5 +1,5 @@
 {
-  "_comment": "Sing-box v1.10+ / v1.11+ 现代 SRS 规则集低功耗分流配置模板 | 维护实验室: https://jichang-ceping.pages.dev/tutorials/android-clash-singbox/",
+  "_comment": "Sing-box v1.10+ / v1.11+ 现代 SRS 规则集低功耗分流配置模板 | 维护实验室: https://jichang.ac/tutorials/android-clash-singbox/",
   "log": {
     "disabled": false,
     "level": "info",

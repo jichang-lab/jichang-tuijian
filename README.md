@@ -29,31 +29,31 @@
 
 > **实验室声明**：我们坚持真金白银自费月付盲测，拒绝任何劣质超售机场充值上榜。在累计实测的 62 家机场中，以下 **3 家** 分别代表了 **「全能 IEPL 专线旗舰」**、**「极致性价比大流量」** 与 **「ChatGPT/Claude 原生 IP 防封 & 4K 流媒体」** 三个维度的最高水准：
 
-| 排名定位 | 机场名称 | 线路架构与核心协议 | 晚高峰 8K / 丢包率 | AI 与 4K 流媒体解锁 | 适合人群 | 深度测评 & 官方防失联入口 |
+| 排名定位 | 机场名称 | 真实门槛价格与王牌套餐 | 线路架构与核心协议 | AI 与 4K 流媒体解锁 | 适合人群 | 深度测评 & 官方防失联入口 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **🥇 Top 1**<br>全能专线旗舰<br>`9.8 / 10` | **Fly Airport** | 企业级深港/沪日 **IEPL 内网专线** + 多入口 BGP 热备<br>`AnyTLS / Hy2 / VLESS / Trojan` | **398,400 Kbps**<br>晚高峰丢包 `0.02%`<br>特殊时期稳如磐石 | ✅ ChatGPT / Claude<br>✅ Netflix / Disney+ 4K<br>✅ TikTok 免拔卡 | 主力长期稳定办公、程序员、外贸跨境、重度 4K/8K 用户 | [📖 深度测评](https://jichang-ceping.pages.dev/reviews/fly-airport/)<br>[🚀 **直达官网注册 →**](https://jichang-ceping.pages.dev/go/fly) |
-| **🥈 Top 2**<br>极致性价比王<br>`9.6 / 10` | **筋斗云**<br>*(Jindouyun)* | 国内多线高防大带宽中转 + 次世代抗 QoS 协议<br>`Hysteria 2 / AnyTLS / Trojan` | **312,000 Kbps**<br>晚高峰丢包 `0.08%`<br>移动/校园网极强 | ✅ ChatGPT 日常对话<br>✅ Netflix 非自制剧<br>✅ YouTube 4K 秒开 | 学生党、高性价比大流量追剧党、软路由共享及双备份首选 | [📖 深度测评](https://jichang-ceping.pages.dev/reviews/jindouyun/)<br>[⚡ **直达官网注册 →**](https://jichang-ceping.pages.dev/go/jdy) |
-| **🥉 Top 3**<br>AI 防封 & 影音王<br>`9.5 / 10` | **寰宇云**<br>*(Huanyuyun)* | 海外高纯度 **原生 ISP 洁净落地 IP** + 智能跨境专线<br>`AnyTLS / VLESS / Hy2 / Trojan` | **296,500 Kbps**<br>晚高峰丢包 `0.05%`<br>低抖动不弹验证盾 | ✅ **Claude 防封专项**<br>✅ ChatGPT 防降智<br>✅ 全区原生 4K 杜比 | Claude / Cursor 开发者、高校科研、Netflix/Apple TV 发烧友 | [📖 深度测评](https://jichang-ceping.pages.dev/reviews/huanyuyun/)<br>[🤖 **直达官网注册 →**](https://jichang-ceping.pages.dev/go/hyy) |
+| **🥇 Top 1**<br>全能专线旗舰<br>`9.8 / 10` | **Fly Airport** | **¥9 / 月起** (200G)<br>年付 ¥88 (大促折合 **¥4.9/月**)<br>IEPL 专线档 500G ¥30/月 | 企业级 **IEPL 内网专线** + BGP 智能 DoH 分流 (`33+` 多国节点)<br>`AnyTLS / VLESS` · 1000Mbps | ✅ ChatGPT / Claude<br>✅ Netflix / Disney+ 4K<br>✅ 可定制独享静态住宅 IP | 主力长期稳定办公、程序员、外贸跨境、重度 4K/8K 用户 | [📖 深度测评](https://jichang-ceping.pages.dev/reviews/fly-airport/)<br>[🚀 **直达官网注册 →**](https://jichang-ceping.pages.dev/go/fly) |
+| **🥈 Top 2**<br>多设备大带宽 & 不限时<br>`9.6 / 10` | **筋斗云**<br>*(Jindouyun)* | **¥16 / 月起** (大促折 **¥9/月**)<br>20–50 设备共享 · 最高 **2000M**<br>永久不限时包 100G–500G | 高速多线中转 + 原生家宽 + 直连容灾备份线 (`23+` 节点)<br>`AnyTLS` · 免邮箱验证秒注册 | ✅ ChatGPT 日常对话<br>✅ Netflix 非自制剧<br>✅ 跨境直播电商专线档 | 家庭/工作室多设备共享、软路由、不限时备用包与直播用户 | [📖 深度测评](https://jichang-ceping.pages.dev/reviews/jindouyun/)<br>[⚡ **直达官网注册 →**](https://jichang-ceping.pages.dev/go/jdy) |
+| **🥉 Top 3**<br>AI 防封 & 不限设备王<br>`9.5 / 10` | **寰宇云**<br>*(Huanyuyun)* | 限定年付 **¥79/年** (**¥6.58/月**)<br>主力 150G ¥18/月 · **不限设备**<br>**1TB 永久不限时仅 ¥158** | 海外高纯度 **原生 ISP 洁净落地 IP** (`25+` 节点含土/秘/英/美/日)<br>`AnyTLS` · 晚高峰不限速 | ✅ **Claude 防封专项**<br>✅ ChatGPT 防降智<br>✅ 全区原生 4K 杜比 | Claude / Cursor 开发者、全家桶不限设备用户、1TB/3TB 囤流量党 | [📖 深度测评](https://jichang-ceping.pages.dev/reviews/huanyuyun/)<br>[🤖 **直达官网注册 →**](https://jichang-ceping.pages.dev/go/hyy) |
 
 ---
 
 ## 🔍 三大严选冠军逐一深度拆解
 
-### 1️⃣ Top 1：Fly Airport — 装好就忘的 IEPL 内网专线全能主力旗舰
-- **核心优势**：物理隔离公网国际出口拥堵，采用深港/沪日多入口精品 BGP + **IEPL 内网专线**架构。即使在晚高峰（20:00–23:30）或敏感时期，电信/联通/移动三网千兆跑满率依然稳居 62 家实测榜首。
-- **技术亮点**：原生配备新一代抗特征识别协议（AnyTLS / Hysteria2 / VLESS-Reality）与私有防污染 DoH 分流模板，Clash Verge Rev、Shadowrocket、Sing-box 一键导入即用。
-- **替代谁最合适**：实测只需花 `奶昔 (Nexitally)`、`花云 (FlowerCloud)`、`WgetCloud`、`TAG` 三分之一到一半的预算，即可获得同等级别的 IEPL 晚高峰零丢包体验。
+### 1️⃣ Top 1：Fly Airport — ¥9/月 200G 起步的 IEPL 内网专线全能主力旗舰
+- **核心优势**：物理隔离公网国际出口拥堵，采用企业级 **IEPL 内网专线 + BGP 智能私有 DoH 分流**架构，覆盖港/台/日/新/美/韩/德/英/越/菲/印/秘等 `33+` 精调节点（峰值 1000Mbps）。即使在晚高峰（20:00–23:30）或敏感时期，三网千兆跑满率依然稳居 62 家实测榜首。
+- **真实套餐性价比**：`标准套餐 200G/月` 仅 **¥9/月**（年付 ¥88，大促买 1 送半年折合仅 **¥4.9/月**！）；`高级套餐 400G/月` ¥15/月；追求极致低延迟可选 `优化专线套餐 500G/月` ¥30/月 或 `1200G 超大流量档` ¥50/月。同时提供零门槛自研客户端与定制独享静态住宅 IP 服务。
+- **替代谁最合适**：实测只需花 `奶昔 (Nexitally)`、`花云 (FlowerCloud)`、`WgetCloud`、`TAG` 几分之一的预算，即可获得同等级别的 IEPL 晚高峰零丢包体验。
 - 🔗 **详细测速图表与套餐指南**：[Fly Airport 2026年12月完整测评报告](https://jichang-ceping.pages.dev/reviews/fly-airport/) ｜ [**立即前往 Fly Airport 官方入口 →**](https://jichang-ceping.pages.dev/go/fly)
 
-### 2️⃣ Top 2：筋斗云 (Jindouyun) — 同价位无敌手的大流量高性价比王牌
-- **核心优势**：将「大带宽三网中转 + 充沛月流量 + 新一代 Hysteria 2 / AnyTLS 抗封锁协议」做到了入门价位段的天花板，主力节点诚实 1x 标准倍率，无暗扣高倍率套路。
-- **技术亮点**：针对中国移动家宽、中国电信跨网及高校校园网弱网环境做过专项入口调优，暴力跑满本地带宽，同时提供不限时按量备用包可选。
+### 2️⃣ Top 2：筋斗云 (Jindouyun) — 2000M 超大带宽、50–100 设备共享与永久不限时流量王牌
+- **核心优势**：全线搭载次世代 **AnyTLS 抗特征识别协议**，覆盖港/台/日/新/美/韩/德/越/菲 `23+` 原生/家宽节点，并配备直连容灾备份线，支持**免邮箱验证秒级注册**！
+- **真实套餐性价比**：`Vip1 (100G/月, 5设备)` ¥16/月（大促买 1 送半年折合 **¥9/月**）；`Vip2 (200G/月, 20设备, 1000M)` ¥32/月；`Vip3 (400G/月, 50设备, 2000M)` ¥55/月；更有支持 **100 台设备同时在线的永久不限时流量包**（100G ¥80 / 200G ¥150 / 500G ¥320，大促加赠 50%）以及 `跨境直播电商专用 1000G IEPL 档`。
 - **替代谁最合适**：正在搜 `狗狗加速`、`飞鸟云`、`青云梯`、`魔戒`、`一元机场` 平替的用户，换用筋斗云可立竿见影告别晚高峰断流与超售卡死。
 - 🔗 **详细测速图表与套餐指南**：[筋斗云机场 2026年12月完整测评报告](https://jichang-ceping.pages.dev/reviews/jindouyun/) ｜ [**立即前往 筋斗云 官方入口 →**](https://jichang-ceping.pages.dev/go/jdy)
 
-### 3️⃣ Top 3：寰宇云 (Huanyuyun) — ChatGPT / Claude 原生 IP 防封与 4K 流媒体神器
-- **核心优势**：许多便宜梯子虽然能测出带宽，但使用万人共享的机房广播脏 IP，一登 Claude 秒封号、打开 ChatGPT 提示 `Access Denied` 或严重降智、Google 搜索疯狂弹人机验证。寰宇云全系精选高誉度海外原生 ISP 洁净落地出口，从根源解决 AI 风控与流媒体锁区。
-- **技术亮点**：港/台/日/新/美/英全区原生解锁 Netflix 4K 非自制剧、Disney+、HBO Max、TikTok 跨区运营与台湾动画疯，Apple TV 家庭影院丝滑秒开。
+### 3️⃣ Top 3：寰宇云 (Huanyuyun) — 全系不限设备数、¥79/年神车与 1TB/3TB 永久不限时 AI 原生专线
+- **核心优势**：全系采用 `AnyTLS` 协议与高誉度海外原生 ISP 洁净落地出口（覆盖港/台/日/新/美/韩/德/英/越/土耳其/菲律宾/秘鲁 `25+` 节点），从根源解决万人骑脏 IP 导致的 Claude 封号、ChatGPT `Access Denied` 与 Google 验证盾，且**全系套餐不限在线设备数、晚高峰不限速**！
+- **真实套餐性价比**：入门神车 `限定年付小包 (60G/月自动重置)` 仅 **¥79/年（折合 ¥6.58/月）**；主力周期 `卫星 150G/月` ¥18/月（买 1 送半年约 ¥9.5/月）、`行星 300G/月` ¥34/月、`恒星 600G/月` ¥60/月；囤货党必看 **`巨量永久不限时 1000G (1TB)` 仅 ¥158**、**`海量永久不限时 3000G (3TB)` 仅 ¥368**（大促期间再加赠 50%）！
 - 🔗 **详细测速图表与套餐指南**：[寰宇云机场 2026年12月完整测评报告](https://jichang-ceping.pages.dev/reviews/huanyuyun/) ｜ [**立即前往 寰宇云 官方入口 →**](https://jichang-ceping.pages.dev/go/hyy)
 
 ---
@@ -106,7 +106,7 @@
    - 📘 保姆级图文教程（含订阅导入、TUN 虚拟网卡与系统代理排障）：[**Clash Verge Rev & Mihomo Party 最新配置指南 →**](https://jichang-ceping.pages.dev/tutorials/clash-verge-rev/)
 2. **iOS 苹果手机 / iPad 端**（首选 **Shadowrocket 小火箭**）：
    - ⚠️ **防锁机警告**：国区 App Store 无法搜索小火箭，需准备非国区（如美区）Apple ID。**切勿在手机「设置 -> iCloud」登录网上免费共享号，否则极易被灰产远程开启丢失模式锁死勒索！** 只在 App Store 商店内登录下载，或直接使用独享成品号：
-   - 🛒 **24h 自动发卡独享美区 Apple ID / 小火箭已购成品下载号**：[**前往 1234小卖铺 自助获取 →**](https://jichang-ceping.pages.dev/go/shop)
+   - 🛒 **24h 自动发卡独享美区 Apple ID / 小火箭已购成品下载号（仅 ¥35 独享可改密）**：[**前往 1234小卖铺 自助获取 →**](https://jichang-ceping.pages.dev/go/shop)
    - 📘 完整扫码导入订阅与分流教程：[**2026 苹果 iOS 小火箭 Shadowrocket 保姆级教程 →**](https://jichang-ceping.pages.dev/tutorials/shadowrocket-ios/)
 3. **Android 安卓手机 / 电视端**（首选 **Clash Meta for Android (CMFA)** 或 **Sing-box**）：
    - 📘 国产手机防杀后台断流与订阅导入指南：[**Android 安卓 Clash Meta 与 Sing-box 配置教程 →**](https://jichang-ceping.pages.dev/tutorials/android-clash-singbox/)

@@ -1,5 +1,5 @@
 {
-  "_comment": "Sing-box v1.10+ / v1.11+ 现代 SRS 规则集低功耗分流配置模板 | 教程: https://jichang.ac/tutorials/android-clash-singbox/ | 严选订阅: Fly(https://jichang.ac/go/fly) · 筋斗云(https://jichang.ac/go/jdy) · 寰宇云(https://jichang.ac/go/hyy)",
+  "_comment": "Sing-box v1.10+ / v1.11+ 现代 SRS 规则集低功耗分流配置模板 | 教程: https://jichang.ac/tutorials/android-clash-singbox/ | 严选订阅: Fly(https://jichang.ac/go/fly?utm_source=github) · 筋斗云(https://jichang.ac/go/jdy?utm_source=github) · 寰宇云(https://jichang.ac/go/hyy?utm_source=github)",
   "log": {
     "disabled": false,
     "level": "info",

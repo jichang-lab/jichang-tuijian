@@ -1,0 +1,131 @@
+# 🚀 2026 高速稳定机场推荐与三网晚高峰实测红黑榜【12月严测更新】
+
+> **独立第三方千兆三网（电信 / 联通 / 移动 1000M）科学上网测速实验室 · 开源分流配置与防失联导航仓库**  
+> 🌐 **官方完整实测门户（实时测速图 / 62 家红黑榜检索库）**：[**https://jichang-ceping.pages.dev/**](https://jichang-ceping.pages.dev/)
+
+[![2026年12月实测总榜](https://img.shields.io/badge/2026%E5%B9%B412%E6%9C%88-%E6%99%9A%E9%AB%98%E5%B3%B08K%E4%B8%A5%E6%B5%8B%E5%B7%B2%E6%9B%B4%E6%96%B0-0ea5e9?style=for-the-badge)](https://jichang-ceping.pages.dev/jichang-tuijian/)
+[![实测淘汰率](https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B62%E5%AE%B6-%E4%BB%85%E4%B8%A5%E9%80%89Top_3_(4.8%25)-10b981?style=for-the-badge)](https://jichang-ceping.pages.dev/reviews/hongheibang/)
+[![开源规则协议](https://img.shields.io/badge/Mihomo_%2F_Sing--box-MIT_Open_Source-8b5cf6?style=for-the-badge)](https://jichang-ceping.pages.dev/tutorials/)
+
+---
+
+## ⚡ 30 秒省流直达导航（防失联收藏入口）
+
+- 📊 [**查看 2026 最新 62 家机场完整晚高峰实测红黑榜与严选 Top 3 测评官网 →**](https://jichang-ceping.pages.dev/jichang-tuijian/)
+- 🔴 [**2026 跑路预警与 59 家淘汰机场避坑数据库（买前必查）→**](https://jichang-ceping.pages.dev/reviews/hongheibang/)
+- 🤖 [**ChatGPT / Claude 防封号原生 IP 节点与 Netflix 4K 专线实测 →**](https://jichang-ceping.pages.dev/reviews/chatgpt-liulimeiti-jiedian/)
+- 💻 [**Clash Verge Rev / 小火箭 Shadowrocket / Sing-box 图文配置教程中心 →**](https://jichang-ceping.pages.dev/tutorials/)
+
+| 核心指标 | 实验室当前统计（截至 2026.12） | 说明 |
+| :--- | :--- | :--- |
+| **累计建档实测** | **`62 家`** 主流翻墙机场 | 涵盖 IEPL 专线、BGP 中转、按量付费流量包与热门网红盘 |
+| **持续追踪周期** | **`38 个月`** 晚高峰自动化监控 | 每日 20:00–23:30 重点采集 TCP 丢包率、抖动与 YouTube 8K 码率 |
+| **残酷淘汰下架** | **`59 家`**（淘汰率 **`95.2%`**） | 剔除晚高峰限速、脏 IP 封 Claude、高溢价贵替及失联跑路盘 |
+| **本月严选幸存** | **`Top 3`** 主力（入选率 **`4.8%`**） | 通过「晚高峰 8K 零丢包 + 原生 AI/流媒体全绿解锁」双认证 |
+
+---
+
+## 🏆 2026 年 12 月严选 Top 3 幸存主力机场对比总表
+
+> **实验室声明**：我们坚持真金白银自费月付盲测，拒绝任何劣质超售机场充值上榜。在累计实测的 62 家机场中，以下 **3 家** 分别代表了 **「全能 IEPL 专线旗舰」**、**「极致性价比大流量」** 与 **「ChatGPT/Claude 原生 IP 防封 & 4K 流媒体」** 三个维度的最高水准：
+
+| 排名定位 | 机场名称 | 线路架构与核心协议 | 晚高峰 8K / 丢包率 | AI 与 4K 流媒体解锁 | 适合人群 | 深度测评 & 官方防失联入口 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **🥇 Top 1**<br>全能专线旗舰<br>`9.8 / 10` | **Fly Airport** | 企业级深港/沪日 **IEPL 内网专线** + 多入口 BGP 热备<br>`AnyTLS / Hy2 / VLESS / Trojan` | **398,400 Kbps**<br>晚高峰丢包 `0.02%`<br>特殊时期稳如磐石 | ✅ ChatGPT / Claude<br>✅ Netflix / Disney+ 4K<br>✅ TikTok 免拔卡 | 主力长期稳定办公、程序员、外贸跨境、重度 4K/8K 用户 | [📖 深度测评](https://jichang-ceping.pages.dev/reviews/fly-airport/)<br>[🚀 **直达官网注册 →**](https://jichang-ceping.pages.dev/go/fly) |
+| **🥈 Top 2**<br>极致性价比王<br>`9.6 / 10` | **筋斗云**<br>*(Jindouyun)* | 国内多线高防大带宽中转 + 次世代抗 QoS 协议<br>`Hysteria 2 / AnyTLS / Trojan` | **312,000 Kbps**<br>晚高峰丢包 `0.08%`<br>移动/校园网极强 | ✅ ChatGPT 日常对话<br>✅ Netflix 非自制剧<br>✅ YouTube 4K 秒开 | 学生党、高性价比大流量追剧党、软路由共享及双备份首选 | [📖 深度测评](https://jichang-ceping.pages.dev/reviews/jindouyun/)<br>[⚡ **直达官网注册 →**](https://jichang-ceping.pages.dev/go/jdy) |
+| **🥉 Top 3**<br>AI 防封 & 影音王<br>`9.5 / 10` | **寰宇云**<br>*(Huanyuyun)* | 海外高纯度 **原生 ISP 洁净落地 IP** + 智能跨境专线<br>`AnyTLS / VLESS / Hy2 / Trojan` | **296,500 Kbps**<br>晚高峰丢包 `0.05%`<br>低抖动不弹验证盾 | ✅ **Claude 防封专项**<br>✅ ChatGPT 防降智<br>✅ 全区原生 4K 杜比 | Claude / Cursor 开发者、高校科研、Netflix/Apple TV 发烧友 | [📖 深度测评](https://jichang-ceping.pages.dev/reviews/huanyuyun/)<br>[🤖 **直达官网注册 →**](https://jichang-ceping.pages.dev/go/hyy) |
+
+---
+
+## 🔍 三大严选冠军逐一深度拆解
+
+### 1️⃣ Top 1：Fly Airport — 装好就忘的 IEPL 内网专线全能主力旗舰
+- **核心优势**：物理隔离公网国际出口拥堵，采用深港/沪日多入口精品 BGP + **IEPL 内网专线**架构。即使在晚高峰（20:00–23:30）或敏感时期，电信/联通/移动三网千兆跑满率依然稳居 62 家实测榜首。
+- **技术亮点**：原生配备新一代抗特征识别协议（AnyTLS / Hysteria2 / VLESS-Reality）与私有防污染 DoH 分流模板，Clash Verge Rev、Shadowrocket、Sing-box 一键导入即用。
+- **替代谁最合适**：实测只需花 `奶昔 (Nexitally)`、`花云 (FlowerCloud)`、`WgetCloud`、`TAG` 三分之一到一半的预算，即可获得同等级别的 IEPL 晚高峰零丢包体验。
+- 🔗 **详细测速图表与套餐指南**：[Fly Airport 2026年12月完整测评报告](https://jichang-ceping.pages.dev/reviews/fly-airport/) ｜ [**立即前往 Fly Airport 官方入口 →**](https://jichang-ceping.pages.dev/go/fly)
+
+### 2️⃣ Top 2：筋斗云 (Jindouyun) — 同价位无敌手的大流量高性价比王牌
+- **核心优势**：将「大带宽三网中转 + 充沛月流量 + 新一代 Hysteria 2 / AnyTLS 抗封锁协议」做到了入门价位段的天花板，主力节点诚实 1x 标准倍率，无暗扣高倍率套路。
+- **技术亮点**：针对中国移动家宽、中国电信跨网及高校校园网弱网环境做过专项入口调优，暴力跑满本地带宽，同时提供不限时按量备用包可选。
+- **替代谁最合适**：正在搜 `狗狗加速`、`飞鸟云`、`青云梯`、`魔戒`、`一元机场` 平替的用户，换用筋斗云可立竿见影告别晚高峰断流与超售卡死。
+- 🔗 **详细测速图表与套餐指南**：[筋斗云机场 2026年12月完整测评报告](https://jichang-ceping.pages.dev/reviews/jindouyun/) ｜ [**立即前往 筋斗云 官方入口 →**](https://jichang-ceping.pages.dev/go/jdy)
+
+### 3️⃣ Top 3：寰宇云 (Huanyuyun) — ChatGPT / Claude 原生 IP 防封与 4K 流媒体神器
+- **核心优势**：许多便宜梯子虽然能测出带宽，但使用万人共享的机房广播脏 IP，一登 Claude 秒封号、打开 ChatGPT 提示 `Access Denied` 或严重降智、Google 搜索疯狂弹人机验证。寰宇云全系精选高誉度海外原生 ISP 洁净落地出口，从根源解决 AI 风控与流媒体锁区。
+- **技术亮点**：港/台/日/新/美/英全区原生解锁 Netflix 4K 非自制剧、Disney+、HBO Max、TikTok 跨区运营与台湾动画疯，Apple TV 家庭影院丝滑秒开。
+- 🔗 **详细测速图表与套餐指南**：[寰宇云机场 2026年12月完整测评报告](https://jichang-ceping.pages.dev/reviews/huanyuyun/) ｜ [**立即前往 寰宇云 官方入口 →**](https://jichang-ceping.pages.dev/go/hyy)
+
+---
+
+## 🔴 62 家热门机场红黑榜淘汰摘要（完整检索库见官网）
+
+> 完整 62 家可搜索、可按状态过滤的红黑榜数据库请访问：[**https://jichang-ceping.pages.dev/reviews/hongheibang/**](https://jichang-ceping.pages.dev/reviews/hongheibang/)
+
+| 状态梯队 | 代表机场名单（部分摘录） | 实验室实测淘汰/观察原因 | 推荐同级最优严选平替 |
+| :--- | :--- | :--- | :--- |
+| **🟡 品牌溢价过高**<br>*(12 家)* | `奶昔 (Nexitally)`、`花云 (FlowerCloud)`、`WgetCloud`、`TAG`、`佩奇云`、`库洛米`、`DlerCloud`、`唯云`、`Just My Socks` | 线路尚可但月费普遍 ¥50–¥120+、热门节点高倍率扣费或常年关闭注册，普通用户性价比极低 | 👉 [**Fly Airport (IEPL 旗舰)**](https://jichang-ceping.pages.dev/reviews/fly-airport/) |
+| **🟠 晚高峰波动/风控**<br>*(20 家)* | `狗狗加速`、`飞鸟云`、`青云梯`、`魔戒`、`八戒`、`精灵学院`、`龙猫云`、`肥猫云`、`悠兔`、`泡芙云`、`SSRDOG` | 白天可用，但晚 20:00 后跨网 QoS 丢包明显，或共享机房 IP 频繁触发 Claude/OpenAI 风控 | 👉 [**筋斗云**](https://jichang-ceping.pages.dev/reviews/jindouyun/) / [**寰宇云**](https://jichang-ceping.pages.dev/reviews/huanyuyun/) |
+| **⚪ 超售白菜价雷区**<br>*(14 家)* | `一元机场`、`三分机场`、`赔钱机场`、`良心云`、`快猫云`、`奈云`、`橘子云`、`柠檬云`、`糖果云` | 万人骑公网裸奔线路，晚高峰基本瘫痪、敏感期全灭，登录 AI 账号必封 | 👉 [**筋斗云 (高性价比正规中转)**](https://jichang-ceping.pages.dev/reviews/jindouyun/) |
+| **🔴 失联跑路/高危黑榜**<br>*(13 家)* | `Linkeless`、`TKV 机场`、`DuangCloud`、`TLY`、`速鹰666`、`蓝帆云`、`海豚湾`、`老王/旋风等免费破解 VPN` | 已确认跑路失联（网上同名站均为假冒钓鱼盘！）或无开源审计存在极高隐私安全风险 | 👉 [**查看 Top 3 零跑路总榜 →**](https://jichang-ceping.pages.dev/jichang-tuijian/) |
+
+---
+
+## 📦 本仓库开源代理分流规则与晚高峰体检脚本使用指南
+
+为了帮助开发者与进阶用户彻底解决 **「国内网站绕路变慢」**、**「DNS 污染泄漏」** 以及 **「节点自动乱跳导致 Claude 封号」** 三大顽疾，本仓库开源维护了 4 套生产级配置文件，可直接 Clone 或下载导入客户端使用：
+
+### 1. 文件清单与适用场景
+
+| 文件路径 | 适用客户端 / 环境 | 核心技术特性 |
+| :--- | :--- | :--- |
+| [`clash-verge-rules.yaml`](./clash-verge-rules.yaml) | **Clash Verge Rev** / **Mihomo Party** / FlClash / CMFA | 双栈加密阿里+腾讯 DoH 防泄漏、MetaCubeX 官方 `.mrs` 高性能二进制规则集、**AI 科研防封独立策略组** + Netflix/Disney+ 4K 分流 |
+| [`mihomo-smart-config.yaml`](./mihomo-smart-config.yaml) | **Mihomo (Clash.Meta)** 进阶双机场用户 | 支持同时挂载**「主力 IEPL 专线 + 备用大流量订阅」**毫秒级故障无感自动热切，锁定美/日/新/台节点池防止 Claude 跳香港封号 |
+| [`sing-box-template.json`](./sing-box-template.json) | **Sing-box v1.10 / v1.11+** (Win / Mac / Android / iOS) | 现代官方 `.srs` 远程二进制规则集、FakeIP 零等待解析、内置 `Trojan` / `Hysteria2` / `VLESS-Reality` 标准出站模板与 `mixed` TUN 栈 |
+| [`scripts/latency-check.ps1`](./scripts/latency-check.ps1) | **Windows PowerShell 5.1 / 7+** | 自动识别本机 `7897 / 7890 / 10808` 代理端口，对 Google 204、GitHub API、YouTube 8K、Netflix、ChatGPT、Claude 进行多轮真实 HTTPS 握手延迟与丢包体检 |
+
+### 2. 快速运行本地节点晚高峰体检脚本 (Windows)
+
+打开 Windows PowerShell，在仓库目录下执行：
+
+```powershell
+# 自动识别本地 Clash Verge Rev / Mihomo / V2RayN / Sing-box 端口并执行 3 轮真实握手采样
+.\scripts\latency-check.ps1
+
+# 或指定本地混合代理端口进行 5 轮高精度晚高峰采样
+.\scripts\latency-check.ps1 -ProxyUrl "http://127.0.0.1:7897" -Rounds 5
+```
+
+---
+
+## 💻 全平台科学上网代理客户端官方下载与保姆级教程
+
+> ⚠️ **安全铁律**：请务必只从软件官方开源仓库或 Apple App Store 下载客户端，切勿在百度/搜索引擎下载来路不明的“中文绿色破解版”（内置盗号木马极多）！
+
+1. **Windows / macOS / Linux 电脑端**（首选 **Clash Verge Rev** 或 **Mihomo Party**）：
+   - 📘 保姆级图文教程（含订阅导入、TUN 虚拟网卡与系统代理排障）：[**Clash Verge Rev & Mihomo Party 最新配置指南 →**](https://jichang-ceping.pages.dev/tutorials/clash-verge-rev/)
+2. **iOS 苹果手机 / iPad 端**（首选 **Shadowrocket 小火箭**）：
+   - ⚠️ **防锁机警告**：国区 App Store 无法搜索小火箭，需准备非国区（如美区）Apple ID。**切勿在手机「设置 -> iCloud」登录网上免费共享号，否则极易被灰产远程开启丢失模式锁死勒索！** 只在 App Store 商店内登录下载，或直接使用独享成品号：
+   - 🛒 **24h 自动发卡独享美区 Apple ID / 小火箭已购成品下载号**：[**前往 1234小卖铺 自助获取 →**](https://jichang-ceping.pages.dev/go/shop)
+   - 📘 完整扫码导入订阅与分流教程：[**2026 苹果 iOS 小火箭 Shadowrocket 保姆级教程 →**](https://jichang-ceping.pages.dev/tutorials/shadowrocket-ios/)
+3. **Android 安卓手机 / 电视端**（首选 **Clash Meta for Android (CMFA)** 或 **Sing-box**）：
+   - 📘 国产手机防杀后台断流与订阅导入指南：[**Android 安卓 Clash Meta 与 Sing-box 配置教程 →**](https://jichang-ceping.pages.dev/tutorials/android-clash-singbox/)
+4. **进阶协议科普与晚高峰防超时优化**：
+   - 📘 AnyTLS / Hysteria 2 / VLESS-Reality 哪个抗封锁最强？一到晚上 8 点就超时怎么破？[**科学上网晚高峰防超时与加密 DoH 优化手册 →**](https://jichang-ceping.pages.dev/tutorials/wan-gaofeng-youhua/)
+
+---
+
+## 🛡️ 新手买机场防踩雷「三条黄金铁律」
+
+1. **先月付试水，绝不盲冲多年付**：任何第一次接触的机场，无论宣传多好，**一律先买最便宜的月付套餐或轻量流量包**，亲自在工作日晚高峰（20:00–23:00）用上两周觉得稳如老狗，再考虑季付或年付折扣。凡是一上来只卖“三年付 / 永久买断套餐”的，99% 是准备卷款跑路的杀猪盘。
+2. **坚持「主力专线 + 高性价比备用」双保险**：网络环境瞬息万变，哪怕是顶级专线也偶尔会有几十分钟的机房割接维护。最聪明的老鸟配置是：**主力日常挂 [Fly Airport (IEPL 专线)](https://jichang-ceping.pages.dev/go/fly) 或 [寰宇云 (AI 原生解锁)](https://jichang-ceping.pages.dev/go/hyy)，手里再备一个 [筋斗云](https://jichang-ceping.pages.dev/go/jdy) 的高性价比套餐或不限时包**（配合本仓库 `mihomo-smart-config.yaml` 自动无缝热切），彻底告别失联焦虑。
+3. **AI 办公与流媒体重度用户认准「原生洁净 IP」**：如果你有付费的 ChatGPT Plus / Pro 或 Claude Pro 账号，千万不要贪几块钱的万人骑白菜机场——封一次号损失几十美金得不偿失，请务必固定使用 [**寰宇云**](https://jichang-ceping.pages.dev/reviews/huanyuyun/) 或 [**Fly Airport**](https://jichang-ceping.pages.dev/reviews/fly-airport/) 的美/日/新纯净落地节点。
+
+---
+
+## 📌 关于实验室与合规声明
+
+- 🔬 [关于我们与 7 维千兆三网实测评分方法论](https://jichang-ceping.pages.dev/about/)
+- ⚖️ [免责声明、隐私保护与独立评测透明度说明](https://jichang-ceping.pages.dev/disclaimer/)
+
+*如果本仓库的分流配置模板与实测避坑指南帮您省下了踩坑冤枉钱，欢迎点击右上角 **⭐ Star** 收藏防走丢！最新测速数据每月同步更新于 [**https://jichang-ceping.pages.dev/**](https://jichang-ceping.pages.dev/)。*

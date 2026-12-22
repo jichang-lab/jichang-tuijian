@@ -1,0 +1,318 @@
+# ==============================================================================
+# Clash Verge Rev / Clash Party (Mihomo Kernel) 分流与防 DNS 泄漏生产级规则模板
+# 维护团队: 千兆三网科学上网测速实验室 (https://jichang-ceping.pages.dev/)
+# 适用客户端: Clash Verge Rev v2.x+ / Mihomo Party / FlClash / Clash Meta for Android
+# 更新日期: 2026-12
+# 使用说明:
+#   1. 将下方 proxy-providers.MainSubscription.url 替换为您在主力机场后台复制的订阅链接
+#      (推荐严选主力榜单: https://jichang-ceping.pages.dev/jichang-tuijian/)
+#   2. 导入 Clash Verge Rev -> 订阅 (Profiles) -> 右键启用并开启系统代理或 TUN 模式
+# ==============================================================================
+
+mixed-port: 7897
+allow-lan: false
+bind-address: "*"
+mode: rule
+log-level: info
+ipv6: false
+unified-delay: true
+tcp-concurrent: true
+global-client-fingerprint: chrome
+keep-alive-interval: 30
+find-process-mode: strict
+
+profile:
+  store-selected: true
+  store-fake-ip: true
+
+# ------------------------------------------------------------------------------
+# 域名嗅探 (解决微信/游戏/电视盒子硬编码 IP 导致的分流失效与晚高峰卡顿)
+# ------------------------------------------------------------------------------
+sniffer:
+  enable: true
+  force-dns-mapping: true
+  parse-pure-ip: true
+  override-destination: false
+  sniff:
+    HTTP:
+      ports: [80, 8080-8880]
+      override-destination: true
+    TLS:
+      ports: [443, 8443]
+    QUIC:
+      ports: [443, 8443]
+  skip-domain:
+    - "Mijia Cloud"
+    - "+.push.apple.com"
+    - "+.wechat.com"
+    - "+.qq.com"
+
+# ------------------------------------------------------------------------------
+# TUN 虚拟网卡配置 (接管终端命令行、Docker、桌面应用与外服游戏流量)
+# ------------------------------------------------------------------------------
+tun:
+  enable: false
+  stack: mixed
+  auto-route: true
+  auto-detect-interface: true
+  strict-route: true
+  dns-hijack:
+    - "any:53"
+    - "tcp://any:53"
+
+# ------------------------------------------------------------------------------
+# 双栈加密 DoH DNS 防污染架构 (国内直连阿里/腾讯 DoH，海外走远程加密解析零泄漏)
+# ------------------------------------------------------------------------------
+dns:
+  enable: true
+  prefer-h3: true
+  listen: 127.0.0.1:1053
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - "*.lan"
+    - "*.local"
+    - "localhost.ptlogin2.qq.com"
+    - "+.srv.nintendo.net"
+    - "+.stun.playstation.net"
+    - "xbox.*.microsoft.com"
+    - "+.msftconnecttest.com"
+    - "+.msftncsi.com"
+    - "ntp.*.com"
+    - "+.pool.ntp.org"
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  proxy-server-nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  nameserver-policy:
+    "geosite:cn,private":
+      - https://dns.alidns.com/dns-query
+      - https://doh.pub/dns-query
+    "geosite:geolocation-!cn":
+      - "https://cloudflare-dns.com/dns-query#🚀 节点选择"
+      - "https://dns.google/dns-query#🚀 节点选择"
+
+# ------------------------------------------------------------------------------
+# 机场订阅源配置 (请替换为您的真实 HTTPS 订阅地址)
+# ------------------------------------------------------------------------------
+proxy-providers:
+  MainSubscription:
+    type: http
+    url: "https://your-subscription-endpoint.invalid/api/v1/client/subscribe?token=REPLACE_WITH_YOUR_TOKEN"
+    interval: 21600
+    path: ./providers/main-subscription.yaml
+    health-check:
+      enable: true
+      url: https://www.gstatic.com/generate_204
+      interval: 300
+      timeout: 5000
+      lazy: true
+
+# ------------------------------------------------------------------------------
+# 精细化场景策略组 (AI 原生防封 / Netflix 4K / 晚高峰自动择优)
+# ------------------------------------------------------------------------------
+proxy-groups:
+  - name: "🚀 节点选择"
+    type: select
+    proxies:
+      - "⚡ 晚高峰自动最优"
+      - "🛡️ 故障自动切换"
+      - "🇭🇰 香港专线组"
+      - "🇯🇵 日本专线组"
+      - "🇸🇬 新加坡专线组"
+      - "🇺🇸 美国原生组"
+    use:
+      - MainSubscription
+
+  - name: "⚡ 晚高峰自动最优"
+    type: url-test
+    use:
+      - MainSubscription
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 40
+
+  - name: "🛡️ 故障自动切换"
+    type: fallback
+    use:
+      - MainSubscription
+    url: https://www.gstatic.com/generate_204
+    interval: 180
+
+  - name: "🤖 AI 科研专线 (ChatGPT/Claude)"
+    type: select
+    proxies:
+      - "🇺🇸 美国原生组"
+      - "🇯🇵 日本专线组"
+      - "🇸🇬 新加坡专线组"
+      - "🚀 节点选择"
+    # 提示: 请固定选择非香港原生洁净 IP 节点，防止 Claude 封号或 OpenAI Access Denied
+
+  - name: "🎬 流媒体 4K (Netflix/Disney+)"
+    type: select
+    proxies:
+      - "🇭🇰 香港专线组"
+      - "🇸🇬 新加坡专线组"
+      - "🇯🇵 日本专线组"
+      - "🇺🇸 美国原生组"
+      - "🚀 节点选择"
+
+  - name: "📲 电报与即时通讯"
+    type: select
+    proxies:
+      - "🇸🇬 新加坡专线组"
+      - "🇭🇰 香港专线组"
+      - "🚀 节点选择"
+
+  - name: "💻 GitHub 与开发加速"
+    type: select
+    proxies:
+      - "⚡ 晚高峰自动最优"
+      - "🇭🇰 香港专线组"
+      - "🇯🇵 日本专线组"
+      - "🚀 节点选择"
+
+  - name: "🇭🇰 香港专线组"
+    type: url-test
+    use:
+      - MainSubscription
+    filter: "(?i)港|HK|Hong Kong"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 35
+
+  - name: "🇯🇵 日本专线组"
+    type: url-test
+    use:
+      - MainSubscription
+    filter: "(?i)日|JP|Japan|Tokyo|Osaka"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 35
+
+  - name: "🇸🇬 新加坡专线组"
+    type: url-test
+    use:
+      - MainSubscription
+    filter: "(?i)新|狮城|SG|Singapore"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 35
+
+  - name: "🇺🇸 美国原生组"
+    type: url-test
+    use:
+      - MainSubscription
+    filter: "(?i)美|US|United States|Los Angeles|San Jose|Seattle"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+
+  - name: "🐟 漏网之鱼"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "⚡ 晚高峰自动最优"
+      - DIRECT
+
+# ------------------------------------------------------------------------------
+# 远程官方 MRS 高性能二进制规则集 (零内存膨胀，秒级热更新)
+# ------------------------------------------------------------------------------
+rule-providers:
+  private:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./ruleset/private.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs"
+    interval: 86400
+
+  ai-suite:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./ruleset/ai-suite.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs"
+    interval: 86400
+
+  netflix:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./ruleset/netflix.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs"
+    interval: 86400
+
+  disney:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./ruleset/disney.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/disney.mrs"
+    interval: 86400
+
+  youtube:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./ruleset/youtube.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs"
+    interval: 86400
+
+  github:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./ruleset/github.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs"
+    interval: 86400
+
+  telegram-ip:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    path: ./ruleset/telegram-ip.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs"
+    interval: 86400
+
+  cn-domain:
+    type: http
+    behavior: domain
+    format: mrs
+    path: ./ruleset/cn-domain.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"
+    interval: 86400
+
+  cn-ip:
+    type: http
+    behavior: ipcidr
+    format: mrs
+    path: ./ruleset/cn-ip.mrs
+    url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"
+    interval: 86400
+
+# ------------------------------------------------------------------------------
+# 分流匹配顺序 (局域网直连 -> AI 防封锁定 -> 4K 影音 -> 开发加速 -> 国内直连 -> 兜底)
+# ------------------------------------------------------------------------------
+rules:
+  - RULE-SET,private,DIRECT
+  - DOMAIN-SUFFIX,anthropic.com,🤖 AI 科研专线 (ChatGPT/Claude)
+  - DOMAIN-SUFFIX,claude.ai,🤖 AI 科研专线 (ChatGPT/Claude)
+  - DOMAIN-SUFFIX,openai.com,🤖 AI 科研专线 (ChatGPT/Claude)
+  - DOMAIN-SUFFIX,chatgpt.com,🤖 AI 科研专线 (ChatGPT/Claude)
+  - DOMAIN-SUFFIX,perplexity.ai,🤖 AI 科研专线 (ChatGPT/Claude)
+  - RULE-SET,ai-suite,🤖 AI 科研专线 (ChatGPT/Claude)
+  - RULE-SET,netflix,🎬 流媒体 4K (Netflix/Disney+)
+  - RULE-SET,disney,🎬 流媒体 4K (Netflix/Disney+)
+  - RULE-SET,youtube,🎬 流媒体 4K (Netflix/Disney+)
+  - RULE-SET,github,💻 GitHub 与开发加速
+  - RULE-SET,telegram-ip,📲 电报与即时通讯,no-resolve
+  - RULE-SET,cn-domain,DIRECT
+  - RULE-SET,cn-ip,DIRECT,no-resolve
+  - MATCH,🐟 漏网之鱼

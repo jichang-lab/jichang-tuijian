@@ -1,0 +1,180 @@
+# ==============================================================================
+# Mihomo (Clash.Meta) 晚高峰抗丢包双备份智能切换配置 (主力 + 备用双订阅融合版)
+# 维护团队: 千兆三网科学上网测速实验室 (https://jichang-ceping.pages.dev/)
+# 核心特性:
+#   - 支持同时挂载「主力 IEPL 专线订阅」+「备用大流量中转订阅」，任何一家波动毫秒级无感热切
+#   - 针对 Hysteria 2 / AnyTLS / VLESS-Reality 启用 TCP 并发握手与统一真实 RTT 延迟评估
+#   - 严格锁定 AI (ChatGPT/Claude) 出口在原生 ISP 组，避免节点乱跳触发异地风控封号
+# 教程中心: https://jichang-ceping.pages.dev/tutorials/wan-gaofeng-youhua/
+# ==============================================================================
+
+port: 7890
+socks-port: 7891
+mixed-port: 7897
+redir-port: 7892
+tproxy-port: 7893
+allow-lan: false
+mode: rule
+log-level: warning
+ipv6: false
+
+# 晚高峰抗断流核心内核参数
+unified-delay: true
+tcp-concurrent: true
+keep-alive-idle: 600
+keep-alive-interval: 15
+geodata-mode: true
+geox-url:
+  geosite: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat"
+  mmdb: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country.mmdb"
+
+external-controller: 127.0.0.1:9097
+secret: ""
+
+profile:
+  store-selected: true
+  store-fake-ip: true
+
+sniffer:
+  enable: true
+  parse-pure-ip: true
+  sniff:
+    HTTP:
+      ports: [80, 8080]
+      override-destination: true
+    TLS:
+      ports: [443, 8443]
+    QUIC:
+      ports: [443, 8443]
+
+dns:
+  enable: true
+  prefer-h3: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-filter:
+    - "+.lan"
+    - "+.local"
+    - "+.msftconnecttest.com"
+    - "time.*.com"
+    - "ntp.*.com"
+    - "localhost.ptlogin2.qq.com"
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  fallback:
+    - "https://1.1.1.1/dns-query#🌐 智能主备总出口"
+    - "https://dns.google/dns-query#🌐 智能主备总出口"
+  fallback-filter:
+    geoip: true
+    geoip-code: CN
+    ipcidr:
+      - 240.0.0.0/4
+
+# ------------------------------------------------------------------------------
+# 双机场防失联订阅池 (推荐架构: 主力 IEPL 专线 + 高性价比备用订阅)
+# 严选榜单参考: https://jichang-ceping.pages.dev/jichang-tuijian/
+# ------------------------------------------------------------------------------
+proxy-providers:
+  PrimaryIEPL:
+    type: http
+    url: "https://primary-iepl-provider.invalid/api/v1/client/subscribe?token=REPLACE_PRIMARY"
+    interval: 14400
+    path: ./providers/primary-iepl.yaml
+    health-check:
+      enable: true
+      url: https://cp.cloudflare.com/generate_204
+      interval: 180
+      timeout: 4000
+      lazy: false
+
+  BackupTransit:
+    type: http
+    url: "https://backup-highflow-provider.invalid/api/v1/client/subscribe?token=REPLACE_BACKUP"
+    interval: 21600
+    path: ./providers/backup-transit.yaml
+    health-check:
+      enable: true
+      url: https://cp.cloudflare.com/generate_204
+      interval: 300
+      timeout: 5000
+      lazy: true
+
+proxy-groups:
+  - name: "🌐 智能主备总出口"
+    type: fallback
+    proxies:
+      - "🏆 主力专线自动择优"
+      - "⚡ 备用大流量自动择优"
+    url: https://cp.cloudflare.com/generate_204
+    interval: 120
+
+  - name: "🏆 主力专线自动择优"
+    type: url-test
+    use:
+      - PrimaryIEPL
+    filter: "(?i)^(?!.*(剩余|到期|官网|套餐|倍)).*$"
+    url: https://cp.cloudflare.com/generate_204
+    interval: 180
+    tolerance: 30
+
+  - name: "⚡ 备用大流量自动择优"
+    type: url-test
+    use:
+      - BackupTransit
+    filter: "(?i)^(?!.*(剩余|到期|官网|套餐)).*$"
+    url: https://cp.cloudflare.com/generate_204
+    interval: 240
+    tolerance: 45
+
+  - name: "🧠 Claude/ChatGPT 防封锁死组"
+    type: fallback
+    use:
+      - PrimaryIEPL
+      - BackupTransit
+    # 排除香港与俄罗斯节点，固定按顺序回退，防止频繁切换 IP 触发 Anthropic/OpenAI 账号风控
+    filter: "(?i)(美|日|新|台|US|JP|SG|TW)"
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+
+  - name: "🎥 YouTube 8K & Netflix 4K"
+    type: select
+    proxies:
+      - "🏆 主力专线自动择优"
+      - "⚡ 备用大流量自动择优"
+      - "🌐 智能主备总出口"
+    use:
+      - PrimaryIEPL
+
+  - name: "🏠 国内直连服务"
+    type: select
+    proxies:
+      - DIRECT
+      - "🌐 智能主备总出口"
+
+rules:
+  # 屏蔽 UDP 443 劣质公网 QUIC 抢占 (若使用 Hysteria 2 代理本身不受影响，仅限制浏览器直连 QUIC 卡死)
+  - AND,((NETWORK,UDP),(DST-PORT,443),(GEOSITE,youtube)),REJECT-DROP
+  - GEOSITE,private,🏠 国内直连服务
+  - DOMAIN-SUFFIX,claude.ai,🧠 Claude/ChatGPT 防封锁死组
+  - DOMAIN-SUFFIX,anthropic.com,🧠 Claude/ChatGPT 防封锁死组
+  - DOMAIN-SUFFIX,chatgpt.com,🧠 Claude/ChatGPT 防封锁死组
+  - DOMAIN-SUFFIX,openai.com,🧠 Claude/ChatGPT 防封锁死组
+  - DOMAIN-SUFFIX,oaistatic.com,🧠 Claude/ChatGPT 防封锁死组
+  - DOMAIN-SUFFIX,oaiusercontent.com,🧠 Claude/ChatGPT 防封锁死组
+  - GEOSITE,category-ai-!cn,🧠 Claude/ChatGPT 防封锁死组
+  - GEOSITE,netflix,🎥 YouTube 8K & Netflix 4K
+  - GEOSITE,disney,🎥 YouTube 8K & Netflix 4K
+  - GEOSITE,youtube,🎥 YouTube 8K & Netflix 4K
+  - GEOSITE,tiktok,🎥 YouTube 8K & Netflix 4K
+  - GEOSITE,github,🌐 智能主备总出口
+  - GEOSITE,google,🌐 智能主备总出口
+  - GEOSITE,telegram,🌐 智能主备总出口
+  - GEOSITE,cn,🏠 国内直连服务
+  - GEOIP,private,🏠 国内直连服务,no-resolve
+  - GEOIP,cn,🏠 国内直连服务,no-resolve
+  - MATCH,🌐 智能主备总出口

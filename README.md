@@ -13,12 +13,15 @@
 
 ## ⚡ 30 秒省流直达导航（防失联收藏入口）
 
-- 📊 [**查看 2026 最新 62 家机场完整晚高峰实测红黑榜与严选 Top 3 测评官网 →**](https://jichang.ac/jichang-tuijian/)
-- 🔴 [**2026 跑路预警与 59 家淘汰机场避坑数据库（买前必查）→**](https://jichang.ac/reviews/hongheibang/)
-- 💰 [**2026 便宜好用 & 永久不限时流量包机场实测（¥158/1TB 永久包 · ¥79/年神车 · 魔戒/一元平替）→**](https://jichang.ac/reviews/buxianshi-liuliangbao-jichang/)
-- 🛡️ [**2026 IEPL 内网专线机场横评：奶昔 / 花云 / WgetCloud / JMS 高性价比平替拆解 →**](https://jichang.ac/reviews/iepl-zhuanxian-duibi/)
+- 📊 [**查看 2026-2027 跨年最新 62 家机场完整晚高峰实测红黑榜与严选 Top 3 测评官网 →**](https://jichang.ac/jichang-tuijian/)
+- 🔴 [**2027 跑路预警与 59 家淘汰机场避坑数据库（买前必查）→**](https://jichang.ac/reviews/hongheibang/)
+- ⚖️ [**奶昔 (Nexitally) / 花云 省 70% 预算 IEPL 平替实测 →**](https://jichang.ac/reviews/nexitally-flowercloud-pingti/) ｜ [**狗狗加速 / 飞鸟云 晚高峰对比真相 →**](https://jichang.ac/reviews/gougou-feiniaoyun-duibi/)
+- 💰 [**2027 永久不限时流量包机场实测（¥158/1TB 永久包）→**](https://jichang.ac/reviews/buxianshi-liuliangbao-jichang/) ｜ [**月付 10 元内便宜好用机场严选 →**](https://jichang.ac/reviews/pianyi-haoyong-jichang/)
+- ⚡ [**2027 港日台超低延迟专线评测 →**](https://jichang.ac/reviews/youxi-diyan-zhuanxian/) ｜ [**2027 元旦/春节/敏感期稳定机场实测 →**](https://jichang.ac/reviews/minganqi-wending-jichang/)
+- 🛡️ [**2027 IEPL 内网专线机场横评：WgetCloud / JMS 高性价比平替拆解 →**](https://jichang.ac/reviews/iepl-zhuanxian-duibi/)
 - 🤖 [**ChatGPT / Claude 防封号原生 IP 节点与 Netflix 4K 专线实测 →**](https://jichang.ac/reviews/chatgpt-liulimeiti-jiedian/)
 - 💻 [**Clash Verge Rev / 小火箭 Shadowrocket / v2rayN / 软路由教程中心 →**](https://jichang.ac/tutorials/)
+- 🌐 [**在线静态三网测速报告镜像 (GitHub Pages)**](https://jichang-lab.github.io/jichang-tuijian/)
 
 | 核心指标 | 实验室当前统计（截至 2026.12） | 说明 |
 | :--- | :--- | :--- |

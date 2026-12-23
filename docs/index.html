@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026-2027 中国三网千兆跨境专线延迟与晚高峰丢包率开源测速报告 | Jichang Benchmark Lab</title>
+  <meta name="description" content="独立开源测速档案：基于深圳电信、北京联通、广州移动 1000M 宽带对 62 家跨境机场节点进行连续 38 个月晚高峰 (20:00-23:30) TCP 丢包率、IEPL 专线延迟与 YouTube 8K 吞吐量对比实测。" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://jichang-lab.github.io/jichang-tuijian/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "2026-2027 中国三网千兆跨境专线延迟与晚高峰丢包率开源测速报告",
+    "datePublished": "2026-01-15",
+    "dateModified": "2026-12-23",
+    "inLanguage": "zh-CN",
+    "author": {
+      "@type": "Organization",
+      "name": "极测网络实验室",
+      "url": "https://jichang.ac/"
+    },
+    "mainEntityOfPage": "https://jichang-lab.github.io/jichang-tuijian/"
+  }
+  </script>
+  <style>
+    :root { --bg: #ffffff; --surface: #f8fafc; --ink: #111827; --body: #374151; --muted: #6b7280; --line: #e5e7eb; --brand: #2563eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; background: var(--bg); color: var(--body); line-height: 1.75; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 40px 20px 72px; }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 32px; }
+    .tag { display: inline-block; font-size: 12px; font-weight: 600; color: var(--brand); background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 999px; padding: 3px 12px; margin-bottom: 12px; }
+    h1 { color: var(--ink); font-size: 28px; line-height: 1.35; margin: 0 0 12px; }
+    h2 { color: var(--ink); font-size: 20px; margin: 36px 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+    p { margin: 0 0 14px; }
+    a { color: var(--brand); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .lead-box { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--brand); border-radius: 8px; padding: 16px 20px; margin: 20px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 14px; }
+    th, td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+    th { background: var(--surface); color: var(--ink); font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top: 16px; }
+    .card { border: 1px solid var(--line); border-radius: 8px; padding: 16px; background: #fff; }
+    .card h3 { margin: 0 0 8px; font-size: 16px; color: var(--ink); }
+    .card p { font-size: 14px; color: var(--muted); margin: 0 0 10px; }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="tag">2026-2027 跨年基准档案 · 三网 1000M 物理测试节点</span>
+      <h1>2026-2027 中国三网千兆跨境专线延迟与晚高峰丢包率开源测速报告</h1>
+      <p>本页面汇总开源规则仓库配套的跨境链路质量长期采样结论。完整 62 家实测数据库与实时可交互筛选表发布于主站：<a href="https://jichang.ac/">极测网络实验室（2027 机场推荐与三网晚高峰实测导航）</a>。</p>
+    </header>
+
+    <div class="lead-box">
+      <strong>核心实验结论（2027 元旦跨年校准）：</strong>在连续 38 个月追踪的 62 家主流服务商中，公网直连与低价超售节点在晚高峰（20:00–23:30）平均 TCP 丢包率高达 24.6%–38.0%；仅有采用企业级 IEPL 内网专线或 AnyTLS 高防多入口架构的 <a href="https://jichang.ac/jichang-tuijian/">2027 高速稳定翻墙机场推荐总榜 Top 3</a> 保持 0.02%–0.08% 零感知丢包与 YouTube 8K 满速缓冲。
+    </div>
+
+    <h2>一、 2027 跨年严选 Top 3 幸存主力链路实测矩阵</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>评测排名与架构定位</th>
+          <th>三网千兆晚高峰下行 / 丢包率</th>
+          <th>核心协议与解锁表现</th>
+          <th>完整图文实测档案</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Top 1 · Fly Airport</strong><br />深港/沪日 IEPL 内网专线旗舰</td>
+          <td>电信 942 Mbps / 联通 918 Mbps<br />晚高峰丢包 0.02% · 港 18ms</td>
+          <td>AnyTLS / VLESS · 全绿解锁 4K 流媒体与 AI，¥9/月 (200G) 起</td>
+          <td><a href="https://jichang.ac/reviews/fly-airport/">Fly Airport IEPL 专线深度测评报告</a></td>
+        </tr>
+        <tr>
+          <td><strong>Top 2 · 筋斗云 (Jindouyun)</strong><br />2000M 多设备大带宽与永久流量包</td>
+          <td>移动 882 Mbps / 电信 865 Mbps<br />晚高峰丢包 0.08% · 8 路容灾</td>
+          <td>AnyTLS 抗 QoS · 20–100 设备并发，支持 100G–500G 永久不限时包</td>
+          <td><a href="https://jichang.ac/reviews/jindouyun/">筋斗云机场晚高峰测速与性价比评测</a></td>
+        </tr>
+        <tr>
+          <td><strong>Top 3 · 寰宇云 (Huanyuyun)</strong><br />海外原生 ISP 洁净 IP · 全系不限设备</td>
+          <td>联通 862 Mbps / 移动 845 Mbps<br />晚高峰丢包 0.05% · Fraud Score 0</td>
+          <td>AnyTLS 原生落地 · Claude/ChatGPT 防封与 Netflix 4K，¥79/年或 1TB ¥158</td>
+          <td><a href="https://jichang.ac/reviews/huanyuyun/">寰宇云原生 IP 防封与 4K 流媒体实测</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>二、 2027 热门竞品横向对比与细分场景专题索引</h2>
+    <div class="grid">
+      <div class="card">
+        <h3><a href="https://jichang.ac/reviews/hongheibang/">62 家热门机场红黑榜与防跑路避坑库</a></h3>
+        <p>完整收录 59 家溢价偏高、晚高峰限速、白菜价超售及已确认失联跑路黑名单档案。</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://jichang.ac/reviews/gougou-feiniaoyun-duibi/">狗狗加速、飞鸟云与主力专线横向实测对比</a></h3>
+        <p>客观对比热门网红机场晚高峰跨网表现、IP 纯净度及 2027 同价位更优替代方案。</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://jichang.ac/reviews/nexitally-flowercloud-pingti/">奶昔 (Nexitally) 与花云高端 IEPL 平替实测</a></h3>
+        <p>实测如何节省 70% 预算获得同等深港/沪日 IEPL 内网专线低延迟零丢包体验。</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://jichang.ac/reviews/buxianshi-liuliangbao-jichang/">2027 永久不限时流量包机场推荐榜</a></h3>
+        <p>按量付费永不过期、不按月清零的高可靠性主力与第二备用防失联流量包对比。</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://jichang.ac/reviews/pianyi-haoyong-jichang/">2027 便宜好用的高性价比机场严选</a></h3>
+        <p>聚焦月付 10 元内、年付百元内正规中转与专线入门档，彻底避开一元超售灵车。</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://jichang.ac/reviews/chatgpt-liulimeiti-jiedian/">ChatGPT / Claude 防封号原生 IP 专线实测</a></h3>
+        <p>解析机房广播脏 IP 触发 OpenAI 与 Anthropic 封号机制及 Scamalytics 0 分原生方案。</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://jichang.ac/reviews/youxi-diyan-zhuanxian/">2027 港日台超低延迟专线与远程开发评测</a></h3>
+        <p>针对 SSH 终端、跨国远程办公、外服联机与 8K 零缓冲场景的极低抖动链路测试。</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://jichang.ac/reviews/minganqi-wending-jichang/">2027 敏感期与节假日依然稳定的抗封锁机场</a></h3>
+        <p>深度拆解 IEPL 物理内网专线与 AnyTLS 协议在特殊时期的抗阻断高可用原理。</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://jichang.ac/reviews/iepl-zhuanxian-duibi/">IEPL 内网专线与普通公网中转架构对比</a></h3>
+        <p>从运营商 BGP 入口、过境跳数与晚高峰 QoS 调度维度讲透专线与中转的核心差异。</p>
+      </div>
+    </div>
+
+    <h2>三、 开源代理客户端分流配置与防断流手册</h2>
+    <ul>
+      <li><a href="https://jichang.ac/tutorials/">2027 全平台科学上网客户端官方下载与配置教程中心</a></li>
+      <li><a href="https://jichang.ac/tutorials/clash-verge-rev/">Windows / macOS Clash Verge Rev 与 Mihomo Party 订阅导入及 TUN 分流教程</a></li>
+      <li><a href="https://jichang.ac/tutorials/shadowrocket-ios/">iOS 苹果小火箭 Shadowrocket 美区 Apple ID 安全下载与防锁机配置指南</a></li>
+      <li><a href="https://jichang.ac/tutorials/android-clash-singbox/">Android 安卓 Clash Meta (CMFA) 与 Sing-box 配置及后台防断流设置</a></li>
+      <li><a href="https://jichang.ac/tutorials/v2rayn-singbox-ruanluyou/">v2rayN 桌面端与软路由透明代理进阶分流指南</a></li>
+      <li><a href="https://jichang.ac/tutorials/wan-gaofeng-youhua/">AnyTLS / Hysteria2 / VLESS 协议对比与晚高峰加密 DoH 防超时优化手册</a></li>
+    </ul>
+
+    <footer>
+      <p>开源仓库：<a href="https://github.com/jichang-lab/jichang-tuijian">github.com/jichang-lab/jichang-tuijian</a> · 评测方法论：<a href="https://jichang.ac/about/">7 维千兆三网实测标准</a> · <a href="https://jichang.ac/disclaimer/">免责声明</a></p>
+    </footer>
+  </div>
+</body>
+</html>

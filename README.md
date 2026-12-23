@@ -7,6 +7,8 @@
 [![实测淘汰率](https://img.shields.io/badge/%E5%AE%9E%E6%B5%8B62%E5%AE%B6-%E4%BB%85%E4%B8%A5%E9%80%89Top_3_(4.8%25)-10b981?style=for-the-badge)](https://jichang.ac/reviews/hongheibang/)
 [![开源规则协议](https://img.shields.io/badge/Mihomo_%2F_Sing--box-MIT_Open_Source-8b5cf6?style=for-the-badge)](https://jichang.ac/tutorials/)
 
+[![2026 三网千兆晚高峰 62 选 3 实测总榜](https://jichang.ac/media/covers/pillar-top3-2026.webp)](https://jichang.ac/jichang-tuijian/)
+
 ---
 
 ## ⚡ 30 秒省流直达导航（防失联收藏入口）
